@@ -1,0 +1,91 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\\u043F\u044031\u0413\u0430\u0440\u0438\u0435\u0432\\\u0422\u0420\u041F\u041E4\u041A\u0423\u0420\u0421\\Yungman_Pr11_Var4\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1E369BA2-8B0F-404D-B460-AEC8129BB153}|Yungman_Pr11_Var4\\Yungman_Pr11_Var4.csproj|c:\\\u043F\u044031\u0433\u0430\u0440\u0438\u0435\u0432\\\u0442\u0440\u043F\u043E4\u043A\u0443\u0440\u0441\\yungman_pr11_var4\\yungman_pr11_var4\\notesavefacade.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1E369BA2-8B0F-404D-B460-AEC8129BB153}|Yungman_Pr11_Var4\\Yungman_Pr11_Var4.csproj|solutionrelative:yungman_pr11_var4\\notesavefacade.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E369BA2-8B0F-404D-B460-AEC8129BB153}|Yungman_Pr11_Var4\\Yungman_Pr11_Var4.csproj|c:\\\u043F\u044031\u0433\u0430\u0440\u0438\u0435\u0432\\\u0442\u0440\u043F\u043E4\u043A\u0443\u0440\u0441\\yungman_pr11_var4\\yungman_pr11_var4\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1E369BA2-8B0F-404D-B460-AEC8129BB153}|Yungman_Pr11_Var4\\Yungman_Pr11_Var4.csproj|solutionrelative:yungman_pr11_var4\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E369BA2-8B0F-404D-B460-AEC8129BB153}|Yungman_Pr11_Var4\\Yungman_Pr11_Var4.csproj|c:\\\u043F\u044031\u0433\u0430\u0440\u0438\u0435\u0432\\\u0442\u0440\u043F\u043E4\u043A\u0443\u0440\u0441\\yungman_pr11_var4\\yungman_pr11_var4\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{1E369BA2-8B0F-404D-B460-AEC8129BB153}|Yungman_Pr11_Var4\\Yungman_Pr11_Var4.csproj|solutionrelative:yungman_pr11_var4\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E369BA2-8B0F-404D-B460-AEC8129BB153}|Yungman_Pr11_Var4\\Yungman_Pr11_Var4.csproj|c:\\\u043F\u044031\u0433\u0430\u0440\u0438\u0435\u0432\\\u0442\u0440\u043F\u043E4\u043A\u0443\u0440\u0441\\yungman_pr11_var4\\yungman_pr11_var4\\textdecorator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1E369BA2-8B0F-404D-B460-AEC8129BB153}|Yungman_Pr11_Var4\\Yungman_Pr11_Var4.csproj|solutionrelative:yungman_pr11_var4\\textdecorator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\\u043F\u044031\u0413\u0430\u0440\u0438\u0435\u0432\\\u0422\u0420\u041F\u041E4\u041A\u0423\u0420\u0421\\Yungman_Pr11_Var4\\Yungman_Pr11_Var4\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "Yungman_Pr11_Var4\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\\u043F\u044031\u0413\u0430\u0440\u0438\u0435\u0432\\\u0422\u0420\u041F\u041E4\u041A\u0423\u0420\u0421\\Yungman_Pr11_Var4\\Yungman_Pr11_Var4\\MainWindow.xaml.cs",
+              "RelativeToolTip": "Yungman_Pr11_Var4\\MainWindow.xaml.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAYwHMAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T05:46:39.894Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "NoteSaveFacade.cs",
+              "DocumentMoniker": "C:\\\u043F\u044031\u0413\u0430\u0440\u0438\u0435\u0432\\\u0422\u0420\u041F\u041E4\u041A\u0423\u0420\u0421\\Yungman_Pr11_Var4\\Yungman_Pr11_Var4\\NoteSaveFacade.cs",
+              "RelativeDocumentMoniker": "Yungman_Pr11_Var4\\NoteSaveFacade.cs",
+              "ToolTip": "C:\\\u043F\u044031\u0413\u0430\u0440\u0438\u0435\u0432\\\u0422\u0420\u041F\u041E4\u041A\u0423\u0420\u0421\\Yungman_Pr11_Var4\\Yungman_Pr11_Var4\\NoteSaveFacade.cs",
+              "RelativeToolTip": "Yungman_Pr11_Var4\\NoteSaveFacade.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwAMAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T05:51:34.209Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\\u043F\u044031\u0413\u0430\u0440\u0438\u0435\u0432\\\u0422\u0420\u041F\u041E4\u041A\u0423\u0420\u0421\\Yungman_Pr11_Var4\\Yungman_Pr11_Var4\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "Yungman_Pr11_Var4\\MainWindow.xaml",
+              "ToolTip": "C:\\\u043F\u044031\u0413\u0430\u0440\u0438\u0435\u0432\\\u0422\u0420\u041F\u041E4\u041A\u0423\u0420\u0421\\Yungman_Pr11_Var4\\Yungman_Pr11_Var4\\MainWindow.xaml",
+              "RelativeToolTip": "Yungman_Pr11_Var4\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-23T05:46:45.737Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TextDecorator.cs",
+              "DocumentMoniker": "C:\\\u043F\u044031\u0413\u0430\u0440\u0438\u0435\u0432\\\u0422\u0420\u041F\u041E4\u041A\u0423\u0420\u0421\\Yungman_Pr11_Var4\\Yungman_Pr11_Var4\\TextDecorator.cs",
+              "RelativeDocumentMoniker": "Yungman_Pr11_Var4\\TextDecorator.cs",
+              "ToolTip": "C:\\\u043F\u044031\u0413\u0430\u0440\u0438\u0435\u0432\\\u0422\u0420\u041F\u041E4\u041A\u0423\u0420\u0421\\Yungman_Pr11_Var4\\Yungman_Pr11_Var4\\TextDecorator.cs",
+              "RelativeToolTip": "Yungman_Pr11_Var4\\TextDecorator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T05:55:39.568Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
